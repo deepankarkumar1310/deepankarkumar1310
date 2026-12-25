@@ -2,7 +2,7 @@
 
 **B.Tech student at SRM Institute of Science and Technology** · I build data and AI projects that solve real problems in India: legal help for migrant workers, climate risk maps, AI-image forensics and big-data pipelines.
 
-- 🔭 Working on **[NyayMitra](https://github.com/deepankarkumar1310/NyayMitra)**, a voice-first legal rights assistant for migrant workers in 6 Indian languages
+- 🔭 Working on **[Sadak Check](https://github.com/deepankarkumar1310/sadak-check)**, checking PMGSY rural roads against satellite images to help pick which ones need a ground check
 - 🌱 Interested in **machine learning, data engineering and AI for social good**
 - 💼 Open to **internships** in ML, data or backend engineering
 
